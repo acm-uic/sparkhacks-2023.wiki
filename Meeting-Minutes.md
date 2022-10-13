@@ -2,6 +2,33 @@
 
 # Meeting Minute Links
 - [10-05-22](#10-05-22-meeting-agenda)
+- [10-12-22](#10-12-22-meeting-agenda)
+
+## 10-12-22 Meeting Agenda
+
+- Q&A for the project, React, and Tailwind
+  - What is the Flourish! about?
+    - Now added to the Wiki!
+  - What is the project timeline/expected time commitment?
+    - Now added to the Wiki!
+  - Various questions about contributions
+    - Check out the contribution guidlines
+- Figma designs
+![Event Mobile](https://user-images.githubusercontent.com/42191425/195477336-9b5cbcb2-5b37-4d97-8899-f8d55d588375.png)
+![About Us](https://user-images.githubusercontent.com/42191425/195477356-522576a0-c8e2-43ba-87d2-7e0e7eba91b0.png)
+![About Us Mobile](https://user-images.githubusercontent.com/42191425/195477377-a7626fc3-1dad-46bd-ba36-a95d72318c22.png)
+- Final call for contributors and expectations
+  - Contributors not on board by Sunday Oct. 16th will be removed from the project. Please put in your PRs for adding yourself to the contributors list.
+  - Links to learning resources
+    - https://reactjs.org/docs/hello-world.html (1-9)
+    - https://tailwindcss.com/docs/utility-first
+    - https://tailwindcss.com/docs/hover-focus-and-other-states
+    - https://tailwindcss.com/docs/responsive-design
+- Work on designs for full size event page
+![IMG_1463](https://user-images.githubusercontent.com/42191425/195477839-03156db9-32b9-42f7-8a54-fff8966eb41c.JPG)
+- What to do for next week
+  - Designs will be released along with issues today. Pick up a few issues and get started!
+  - Read up on https://reactjs.org/docs/hooks-intro.html (1-5)
 
 ## 10-05-22 Meeting Agenda
 
