@@ -14,6 +14,7 @@
   - Various questions about contributions
     - Check out the contribution guidlines
 - Figma designs
+
 ![Event Mobile](https://user-images.githubusercontent.com/42191425/195477336-9b5cbcb2-5b37-4d97-8899-f8d55d588375.png)
 ![About Us](https://user-images.githubusercontent.com/42191425/195477356-522576a0-c8e2-43ba-87d2-7e0e7eba91b0.png)
 ![About Us Mobile](https://user-images.githubusercontent.com/42191425/195477377-a7626fc3-1dad-46bd-ba36-a95d72318c22.png)
