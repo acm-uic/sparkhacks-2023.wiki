@@ -18,6 +18,7 @@
 ![Event Mobile](https://user-images.githubusercontent.com/42191425/195477336-9b5cbcb2-5b37-4d97-8899-f8d55d588375.png)
 ![About Us](https://user-images.githubusercontent.com/42191425/195477356-522576a0-c8e2-43ba-87d2-7e0e7eba91b0.png)
 ![About Us Mobile](https://user-images.githubusercontent.com/42191425/195477377-a7626fc3-1dad-46bd-ba36-a95d72318c22.png)
+
 - Final call for contributors and expectations
   - Contributors not on board by Sunday Oct. 16th will be removed from the project. Please put in your PRs for adding yourself to the contributors list.
   - Links to learning resources
@@ -30,6 +31,8 @@
 - What to do for next week
   - Designs will be released along with issues today. Pick up a few issues and get started!
   - Read up on https://reactjs.org/docs/hooks-intro.html (1-5)
+
+![Event](https://user-images.githubusercontent.com/42191425/195482500-97878d45-fbd2-41dd-ac3d-96d1573e140e.png)
 
 ## 10-05-22 Meeting Agenda
 
