@@ -3,6 +3,19 @@
 # Meeting Minute Links
 - [10-05-22](#10-05-22-meeting-agenda)
 - [10-12-22](#10-12-22-meeting-agenda)
+- [10-19-22](#10-19-22-meeting-agenda)
+
+## 10-19-22-meeting agenda
+- Issue review
+  - 4 issues closed, keep up the great work!
+  - Make sure that you are properly linking your issue in your PR
+  - Try not to take too many of the easy ones
+- Milestone overview
+  - We need to get the designs done by December, and iteration 1 should be done by January
+- Design workshopping
+  - Working on social page, need some ideas for how to layout the newsletter and social media section
+  - [Working Doc](https://docs.google.com/spreadsheets/d/1fpuWfxRw8xP7Jnsklh3Z4oUY5HZ4ktTusuqQFRFkuws/edit?usp=sharing)
+![IMG_1470](https://user-images.githubusercontent.com/42191425/197089580-7fdc5ef8-7554-47bf-9a41-cd3624b0b2a3.JPG)
 
 ## 10-12-22 Meeting Agenda
 
