@@ -16,6 +16,9 @@
   - Working on social page, need some ideas for how to layout the newsletter and social media section
   - [Working Doc](https://docs.google.com/spreadsheets/d/1fpuWfxRw8xP7Jnsklh3Z4oUY5HZ4ktTusuqQFRFkuws/edit?usp=sharing)
 ![IMG_1470](https://user-images.githubusercontent.com/42191425/197089580-7fdc5ef8-7554-47bf-9a41-cd3624b0b2a3.JPG)
+- Figma Designs
+![Social](https://user-images.githubusercontent.com/42191425/197098325-69d4d1f2-5f67-4748-8924-037ede8b68f4.png)
+![Social Mobile](https://user-images.githubusercontent.com/42191425/197098337-4f361daa-f5e4-420b-a56f-a3712823f14b.png)
 
 ## 10-12-22 Meeting Agenda
 
