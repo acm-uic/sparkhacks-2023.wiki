@@ -6,7 +6,7 @@
 - [10-12-22](#10-12-22-meeting-agenda)
 - [10-19-22](#10-19-22-meeting-agenda)
 
-## 10-26-22-meeting-agenda)
+## 10-26-22-meeting-agenda
 - What is Git actually?
     - Git is a tool to version and track changes in code across a large number of contributors
 - What is a git tree?
