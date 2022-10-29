@@ -1,9 +1,55 @@
 > This page documents meeting notes and agendas from each of our discussion meetings. All agendas and meeting notes should have relevant documents linked.
 
 # Meeting Minute Links
+- [10-26-22](#10-26-22-meeting-agenda)
 - [10-05-22](#10-05-22-meeting-agenda)
 - [10-12-22](#10-12-22-meeting-agenda)
 - [10-19-22](#10-19-22-meeting-agenda)
+
+## 10-26-22-meeting-agenda)
+- What is Git actually?
+    - Git is a tool to version and track changes in code across a large number of contributors
+- What is a git tree?
+    - Explain branches, basic idea of merging, etc
+    - `git log --graph --pretty=oneline --abbrev-commit`
+- Basic Commands
+    - `git clone`
+    - `git pull`
+- Branches
+    - `git checkout -b`
+    - `git checkout`
+- Commits
+    - “Commit to history”
+    - Add and remove files
+        - `git add`
+        - `git add -A`
+        - `git clean -f`
+        - `git restore --staged`
+    - `git commit`
+        - `--amend`
+        - `-a`
+- Pushing
+    - `git push`
+    - `git push origin HEAD`
+- Merging & Rebasing
+    - What is a merge
+        - `git merge`
+    - What is a rebase
+        - `git rebase`
+- Pull Requests
+- Common Errors and how to resolve them
+    - Divergent Branches
+    - Merge Conflicts
+- Reverting specific files
+    - `git checkout --`
+- Diffs & Patches
+- React Hooks
+    - What are React Hooks?
+    - What are they used for?
+    - React useState
+    - React useEffect
+
+These are intended to be used as a reminder for those who attended the meeting on Wednesday.
 
 ## 10-19-22-meeting agenda
 - Issue review
