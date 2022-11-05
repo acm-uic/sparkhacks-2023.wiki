@@ -1,12 +1,22 @@
 > This page documents meeting notes and agendas from each of our discussion meetings. All agendas and meeting notes should have relevant documents linked.
 
 # Meeting Minute Links
+- [11-02-22](#11-02-22-meeting-agenda)
 - [10-26-22](#10-26-22-meeting-agenda)
 - [10-05-22](#10-05-22-meeting-agenda)
 - [10-12-22](#10-12-22-meeting-agenda)
 - [10-19-22](#10-19-22-meeting-agenda)
 
-## 10-26-22-meeting-agenda
+## 11-02-22 Meeting Agenda
+- Quick review of milestones
+    - We are ahead! Yay 🎉
+- Project Overview
+    - Plenty of issues available
+- Design for RSVP/Contact page
+![IMG_1476](https://user-images.githubusercontent.com/42191425/200094035-052ad5f7-d22c-45e7-8e6e-335165f67ac9.JPG)
+- Figma design still WIP
+
+## 10-26-22 Meeting Agenda
 - What is Git actually?
     - Git is a tool to version and track changes in code across a large number of contributors
 - What is a git tree?
@@ -51,7 +61,7 @@
 
 These are intended to be used as a reminder for those who attended the meeting on Wednesday.
 
-## 10-19-22-meeting agenda
+## 10-19-22 Meeting Agenda
 - Issue review
   - 4 issues closed, keep up the great work!
   - Make sure that you are properly linking your issue in your PR
