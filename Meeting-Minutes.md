@@ -14,7 +14,9 @@
     - Plenty of issues available
 - Design for RSVP/Contact page
 ![IMG_1476](https://user-images.githubusercontent.com/42191425/200094035-052ad5f7-d22c-45e7-8e6e-335165f67ac9.JPG)
-- Figma design still WIP
+- Figma designs
+![Contact](https://user-images.githubusercontent.com/42191425/203862487-67ab3a3c-9cd4-43eb-b5a8-85714766d750.png)
+![Contact Mobile](https://user-images.githubusercontent.com/42191425/203862507-224aa865-edc3-4b28-8bda-c406115b7cc1.png)
 
 ## 10-26-22 Meeting Agenda
 - What is Git actually?
